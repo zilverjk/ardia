@@ -83,7 +83,7 @@ everything since the previous stable, nightlies included.
   plain `open`. The smoke script does this for you.
 - **Build from a clean tree.** release.sh archives the working tree, so another agent's half-finished
   edit would ship. Check `git status` first (below).
-- **Commits** go to `main` with the trailer `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
+- **Commits** go to `main` with the trailer `Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>`.
 
 ## 1. Check the tree
 
